@@ -1,6 +1,6 @@
 ## Hi, I'm Anurag 👋
 
-Backend engineer with 2.5 years of experience building Python microservices for a security platform. I work mostly with **Django, Kafka, MongoDB and Elasticsearch**, and I'm currently focused on **production LLM systems**: RAG, evaluation, and agents with tool use.
+Backend engineer with 2.7 years of experience building Python microservices for a security platform. I work mostly with **Django, Kafka, MongoDB and Elasticsearch**, and I'm currently focused on **production LLM systems**: RAG, evaluation, and agents with tool use.
 
 ### What I work on
 - **Event-driven backends:** Kafka-based services for processing high-volume security alerts
@@ -18,4 +18,4 @@ Backend engineer with 2.5 years of experience building Python microservices for 
 **DevOps:** Docker, Kubernetes, AWS, GitHub Actions, Liquibase
 
 ### Connect
-[LinkedIn](https://www.linkedin.com/in/anurag-anugam/) · aanugam@gmail.com
+[LinkedIn](https://www.linkedin.com/in/anurag-anugam/)
